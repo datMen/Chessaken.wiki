@@ -1,0 +1,1 @@
+The goal of the Chessaken game is to win the adversary using your brilliant mind. In order to reach this goal, you'll have to think a dynamic strategy based on the implications of each move (what happens if I move this piece to that square?). The best chess players are those who can think many moves ahead, evaluating every consequence and choosing the most optimal strategy.
