@@ -3,12 +3,10 @@ Main class, it controls general game stuff.
 * **Game related functions:**
     * Change turn when a team moves a piece.
     * Check if a player lost (checkmate).
-
 * **Squares related functions:**
     * Get the closest square from a position in the scene.
     * Hover all squares the piece can move.
     * Check if squares between the king and a castling tower are not targeted by an enemy.
-
 * **Pieces related functions:**
     * Check if the king is in check.
     * Destroy a piece when its eaten.
